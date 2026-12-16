@@ -1,0 +1,22 @@
+Place your citations here
+
+###############################################
+Source: Gemini 4 Hydrogen (Google AI)
+Description: Used for planning, MVC file structure, color palette constants, cosmetic gate/component icon drawing helpers in ui_helpers.py, and debugging CMU Graphics event handlers
+###############################################
+
+###############################################
+Source: CMU Graphics Documentation & 15-112 Course Notes (https://www.cs.cmu.edu/~112/notes/notes-animations-part1.html)
+Description: Referenced for CMU Graphics desktop app setup, mouse/keyboard event handlers, shape drawing primitives, and the rounded() helper
+###############################################
+
+###############################################
+Source: Electronics Tutorials – Logic Gates & Sequential Circuits (https://www.electronics-tutorials.ws/logic/logic_1.html)
+Description: Referenced for standard schematic gate shapes (AND, OR, XOR, NOT), D flip-flop behaviour, and 7-segment display encodings
+###############################################
+
+###############################################
+Source: Build Electronic Circuits (https://www.build-electronic-circuits.com/)
+Description: Referenced various diagrams, methodology for building preset circuits
+###############################################
+

@@ -1,0 +1,34 @@
+You can store your prompts and AI responses however you want in this folder.
+You can place them all in one file, or one per file.
+You can store them in a text file, an xlsx file, or whatever you want.
+
+Here is an example:
+
+###############################################
+Prompt to Gemini 4 Hydrogen:
+
+I am going to start work on my ui, before I begin, give me a list of good colours to have for my parts, components, etc
+
+Response:
+
+Here is the list of layout dimensions, colors, and signal state constants for your UI:
+
+SIDEBAR = 196
+HEADER = 68
+FOOTER = 44
+GRID = 24
+PANEL = rgb(19, 26, 39)
+CANVAS = rgb(12, 18, 29)
+GRID_LINE = rgb(19, 28, 43)
+SURFACE = rgb(28, 39, 56)
+DIVIDER = rgb(44, 57, 77)
+INK = rgb(232, 239, 249)
+MUTED = rgb(155, 174, 198)
+ACCENT = rgb(117, 176, 255)
+HIGH = rgb(77, 245, 162)
+LOW = rgb(80, 91, 110)
+UNKNOWN = rgb(249, 203, 108)
+
+
+
+###############################################

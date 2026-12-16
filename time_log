@@ -1,0 +1,61 @@
+###############################################
+Total Time: 730 minutes
+###############################################
+
+###############################################
+Date: 23-Nov
+Start Time: 2:00pm
+End Time: 2:30pm
+Duration; 30 minutes
+Description: Thinking of how to implement my project
+###############################################
+
+###############################################
+Date: 23-Nov
+Start Time: 8:00pm
+End Time: 8:45pm
+Duration; 45 minutes
+Description: Created planning markdown files detailing process for creating my project 
+(For my own use during implementation)
+###############################################
+
+###############################################
+Date: 26-Nov to 27-Nov
+Start Time: 8:30pm
+End Time: 12:30am
+Duration; 240 minutes
+Description: Implemented models.py, which includes the design and code for the logic gates, 
+Circuits, circuitboards, etc
+###############################################
+
+###############################################
+Date: 27-Nov to 28-Nov
+Start Time: 9:00pm
+End Time: 12:05am
+Duration; 185 minutes
+Description: Implemented ui_helpers.py, which includes various helper functions related to drawing the components of a circuit board/logic gates
+###############################################
+
+###############################################
+Date: 28-Nov
+Start Time: 7:00pm
+End Time: 9:30pm
+Duration; 150 minutes
+Description: Implemented main.py which contains the MVC interface and code needed to run the program
+###############################################
+
+###############################################
+Date: 30-Nov
+Start Time: 1:30pm
+End Time: 2:30pm
+Duration; 60 minutes
+Description: Implemented presets.py, updated README
+###############################################
+
+###############################################
+Date: 02-Dec
+Start Time: 11:00pm
+End Time: 11:20pm
+Duration; 20 minutes
+Description: Recorded and uploaded video
+###############################################

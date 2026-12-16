@@ -1,0 +1,35 @@
+You can store your prompts and AI responses however you want in this folder.
+You can place them all in one file, or one per file.
+You can store them in a text file, an xlsx file, or whatever you want.
+
+Here is an example:
+
+###############################################
+Prompt to Gemini 4 Hydrogen:
+
+Consider my revamped models file. If I want to make a functioning circuit board, what other methods should I add to my circuitBoard class
+
+Response:
+
+To make your CircuitBoard fully functional—handling signal propagation, clock ticks, sequential flip-flop sampling, nested CustomIC evaluation, and unstable feedback loops—you should add the following methods and attributes to CircuitBoard:
+
+1. Simulation & Propagation Methods to Add to CircuitBoard
+
+Track stability in __init__(self, name='Main Board'):
+Add self.unstable = False so the board (and your UI warning banner) knows whether the circuit settled cleanly or hit an oscillation loop.
+relax(self, inPlace=False) (Iterative Signal Relaxation):
+Collect all pins across self.components.
+Run a loop up to len(self.components) + 10 passes. On each pass, snapshot before = [pin.state for pin in pins], call wire.transfer() on every wire in self.wires, and call component.evaluate() on every component in self.components (if inPlace=True, transfer each component's input wires right before evaluating that component).
+If before == [pin.state for pin in pins], return True (stabilized). If the loop finishes without settling, return False.
+settle(self) (Stabilization & Sub-Board Status Rollup):
+Set self.unstable = not self.relax().
+Loop through self.components—if any CustomIC has component.internalBoard.unstable == True, set self.unstable = True as well so top-level boards reflect inner instability.
+
+(Optional edge-case helpers): You can also add unknownGateOutputs(), hasUnknownFeedback(), and probeFeedback() to catch inverter feedback loops whose pins all start at None (which you can mark with an # EXEMPT CODE: comment if you'd like).
+
+simulate(self, advanceClocks=False) (Two-Phase Clock & Flip-Flop Step):
+
+Phase 1 (Clocks & Combinational Logic): If advanceClocks is True, iterate over every board in self.boards() and call component.tick() on each Clock. Then call self.settle() so updated clock edges reach every DFlipFlop's CLK pin.
+
+Phase 2 (Edge-Triggered Registers): Iterate over every board in self.boards() and call component.sample() on each DFlipFlop. If any flip-flop's storedState changed, call self.settle() a second time so the new Q outputs propagate downstream.
+###############################################

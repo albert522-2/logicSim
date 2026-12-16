@@ -1,0 +1,25 @@
+To run: Download file and run python main.py or python3 main.py in terminal
+
+###############################################
+Features List
+###############################################
+
+Component Placement & Editing: Click or drag parts (Switch, Clock, AND, OR, NOT, XOR, D Flip-Flop, LED, 7-Segment, Full Adder) from the sidebar onto the grid, drag them around, and delete items with Backspace, Delete, or Right-Click.
+
+Wiring & Live Simulation: Drag from an output pin to an input pin to connect wires. Click Switches to toggle them. Circuit is able to update in real time.
+
+Internal Circuits: Double-click a Custom IC (e.g. Full Adder) or select it and press 'I' to view its internal circuit. Click the top breadcrumbs or press Escape to go back.
+
+Unstable Loop Detection: Detects oscillating feedback loops (e.g. a NOT gate wired to itself) and shows an "Unstable Loop Detected" warning until the loop is broken.
+
+###############################################
+Grading Shortcuts
+###############################################
+
+1: Load the 1-bit Full Adder demo (toggle A, B, or Cin; double-click or press 'I' on the chip to inspect inside).
+2: Load the 4-bit Synchronous Counter demo (counts 0 to F on a 7-Segment display).
+3: Load the Unstable Loop demo (NOT gate wired to its own input).
+N: Open a blank board.
+I: Inspect the selected Custom IC.
+Escape: Cancel wire/placement or return to the previous board.
+Backspace / Delete / Right-Click: Delete the selected or clicked component or wire.
